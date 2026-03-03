@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Sārathi — Decision Intelligence for Founders</title>
+		<meta name="description" content="Sārathi is a decision intelligence system that analyzes your business context, detects cognitive biases, and gives you a clear path forward — in 90 seconds." />
+
+		<!-- Open Graph -->
+		<meta property="og:title" content="Sārathi — Decision Intelligence for Founders" />
+		<meta property="og:description" content="Analyze your business context, detect cognitive biases, and get a clear path forward — in 90 seconds." />
+		<meta property="og:type" content="website" />
+		<meta property="og:image" content="https://www.cognecto.com/og-image.png" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="Sārathi — Decision Intelligence for Founders" />
+		<meta name="twitter:description" content="Your decisions deserve more than gut feeling." />
+
+		<!-- Favicon (inline data URI — no separate request, works in dev & prod) -->
+		<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSI+IDxjaXJjbGUgY3g9IjI0IiBjeT0iMjQiIHI9IjIyIiBzdHJva2U9IiNENEE1NzQiIHN0cm9rZS13aWR0aD0iMS41IiAvPiA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIzLjUiIHN0cm9rZT0iI0Q0QTU3NCIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+IDxsaW5lIHgxPSIyNCIgeTE9IjMiIHgyPSIyNCIgeTI9IjIwLjUiIHN0cm9rZT0iI0Q0QTU3NCIgc3Ryb2tlLXdpZHRoPSIxLjIiIC8+IDxsaW5lIHgxPSIyNCIgeTE9IjI3LjUiIHgyPSIyNCIgeTI9IjQ1IiBzdHJva2U9IiNENEE1NzQiIHN0cm9rZS13aWR0aD0iMS4yIiAvPiA8bGluZSB4MT0iMyIgeTE9IjI0IiB4Mj0iMjAuNSIgeTI9IjI0IiBzdHJva2U9IiNENEE1NzQiIHN0cm9rZS13aWR0aD0iMS4yIiAvPiA8bGluZSB4MT0iMjcuNSIgeTE9IjI0IiB4Mj0iNDUiIHkyPSIyNCIgc3Ryb2tlPSIjRDRBNTc0IiBzdHJva2Utd2lkdGg9IjEuMiIgLz4gPGxpbmUgeDE9IjkuMTUiIHkxPSI5LjE1IiB4Mj0iMjEuNSIgeTI9IjIxLjUiIHN0cm9rZT0iI0Q0QTU3NCIgc3Ryb2tlLXdpZHRoPSIxIiAvPiA8bGluZSB4MT0iMjYuNSIgeTE9IjI2LjUiIHgyPSIzOC44NSIgeTI9IjM4Ljg1IiBzdHJva2U9IiNENEE1NzQiIHN0cm9rZS13aWR0aD0iMSIgLz4gPGxpbmUgeDE9IjM4Ljg1IiB5MT0iOS4xNSIgeDI9IjI2LjUiIHkyPSIyMS41IiBzdHJva2U9IiNENEE1NzQiIHN0cm9rZS13aWR0aD0iMSIgLz4gPGxpbmUgeDE9IjIxLjUiIHkxPSIyNi41IiB4Mj0iOS4xNSIgeTI9IjM4Ljg1IiBzdHJva2U9IiNENEE1NzQiIHN0cm9rZS13aWR0aD0iMSIgLz4gPGNpcmNsZSBjeD0iMjQiIGN5PSIzIiByPSIyIiBmaWxsPSIjRDRBNTc0IiAvPiA8L3N2Zz4=" />
+		<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSI+IDxjaXJjbGUgY3g9IjI0IiBjeT0iMjQiIHI9IjIyIiBzdHJva2U9IiNENEE1NzQiIHN0cm9rZS13aWR0aD0iMS41IiAvPiA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIzLjUiIHN0cm9rZT0iI0Q0QTU3NCIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+IDxsaW5lIHgxPSIyNCIgeTE9IjMiIHgyPSIyNCIgeTI9IjIwLjUiIHN0cm9rZT0iI0Q0QTU3NCIgc3Ryb2tlLXdpZHRoPSIxLjIiIC8+IDxsaW5lIHgxPSIyNCIgeTE9IjI3LjUiIHgyPSIyNCIgeTI9IjQ1IiBzdHJva2U9IiNENEE1NzQiIHN0cm9rZS13aWR0aD0iMS4yIiAvPiA8bGluZSB4MT0iMyIgeTE9IjI0IiB4Mj0iMjAuNSIgeTI9IjI0IiBzdHJva2U9IiNENEE1NzQiIHN0cm9rZS13aWR0aD0iMS4yIiAvPiA8bGluZSB4MT0iMjcuNSIgeTE9IjI0IiB4Mj0iNDUiIHkyPSIyNCIgc3Ryb2tlPSIjRDRBNTc0IiBzdHJva2Utd2lkdGg9IjEuMiIgLz4gPGxpbmUgeDE9IjkuMTUiIHkxPSI5LjE1IiB4Mj0iMjEuNSIgeTI9IjIxLjUiIHN0cm9rZT0iI0Q0QTU3NCIgc3Ryb2tlLXdpZHRoPSIxIiAvPiA8bGluZSB4MT0iMjYuNSIgeTE9IjI2LjUiIHgyPSIzOC44NSIgeTI9IjM4Ljg1IiBzdHJva2U9IiNENEE1NzQiIHN0cm9rZS13aWR0aD0iMSIgLz4gPGxpbmUgeDE9IjM4Ljg1IiB5MT0iOS4xNSIgeDI9IjI2LjUiIHkyPSIyMS41IiBzdHJva2U9IiNENEE1NzQiIHN0cm9rZS13aWR0aD0iMSIgLz4gPGxpbmUgeDE9IjIxLjUiIHkxPSIyNi41IiB4Mj0iOS4xNSIgeTI9IjM4Ljg1IiBzdHJva2U9IiNENEE1NzQiIHN0cm9rZS13aWR0aD0iMSIgLz4gPGNpcmNsZSBjeD0iMjQiIGN5PSIzIiByPSIyIiBmaWxsPSIjRDRBNTc0IiAvPiA8L3N2Zz4=" />
+
+		<!-- Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300..700&display=swap" rel="stylesheet" />
+
+		<link rel="stylesheet" href="./base.css" />
+		<link rel="stylesheet" href="./style.css" />
+		<link rel="stylesheet" href="./page.css" />
+	</head>
+	<body>
+		<!-- Skip to content -->
+		<a href="#main" class="sr-only" style="position: fixed; top: 0; left: 0; z-index: 9999; padding: var(--space-3) var(--space-4); background: var(--color-accent); color: var(--color-text-inverse)">Skip to content</a>
+
+		<!-- Header -->
+		<header class="header" id="header">
+			<div class="header-inner">
+				<a href="#" class="logo-link" aria-label="Sārathi home">
+					<!-- SVG Logo: dharma wheel / chariot wheel — geometric, minimal -->
+					<svg class="logo-icon" width="32" height="32" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+						<!-- Outer rim -->
+						<circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="1.5" />
+						<!-- Hub -->
+						<circle cx="24" cy="24" r="3.5" stroke="currentColor" stroke-width="1.5" />
+						<!-- 8 spokes from hub to rim -->
+						<line x1="24" y1="3" x2="24" y2="20.5" stroke="currentColor" stroke-width="1.2" />
+						<line x1="24" y1="27.5" x2="24" y2="45" stroke="currentColor" stroke-width="1.2" />
+						<line x1="3" y1="24" x2="20.5" y2="24" stroke="currentColor" stroke-width="1.2" />
+						<line x1="27.5" y1="24" x2="45" y2="24" stroke="currentColor" stroke-width="1.2" />
+						<line x1="9.15" y1="9.15" x2="21.5" y2="21.5" stroke="currentColor" stroke-width="1" />
+						<line x1="26.5" y1="26.5" x2="38.85" y2="38.85" stroke="currentColor" stroke-width="1" />
+						<line x1="38.85" y1="9.15" x2="26.5" y2="21.5" stroke="currentColor" stroke-width="1" />
+						<line x1="21.5" y1="26.5" x2="9.15" y2="38.85" stroke="currentColor" stroke-width="1" />
+						<!-- Accent dot at top — the north star / direction pointer -->
+						<circle cx="24" cy="3" r="2" fill="currentColor" />
+					</svg>
+					<span class="logo-text">Sārathi</span>
+				</a>
+				<nav class="header-nav" aria-label="Main navigation">
+					<a href="#how-it-works" class="nav-link">How it works</a>
+					<a href="#problem" class="nav-link">The problem</a>
+					<a href="#credibility" class="nav-link hide-mobile">About</a>
+					<button data-theme-toggle aria-label="Switch to light mode" class="theme-btn">
+						<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+							<circle cx="12" cy="12" r="5" />
+							<path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+						</svg>
+					</button>
+				</nav>
+			</div>
+		</header>
+
+		<main id="main">
+			<!-- ============ HERO ============ -->
+			<section class="hero" id="hero">
+				<div class="hero-inner">
+					<div class="hero-badge fade-in">Decision Intelligence System</div>
+					<h1 class="hero-title fade-in">
+						Your decisions deserve<br />
+						<span class="hero-accent">more than gut feeling.</span>
+					</h1>
+					<p class="hero-subtitle fade-in">Sārathi analyzes your business context, detects cognitive biases, and gives you a clear path forward — in 90 seconds.</p>
+					<div class="hero-actions fade-in">
+						<a href="#cta" class="btn btn-primary btn-lg">Try Sārathi Free</a>
+						<a href="#how-it-works" class="btn btn-ghost"
+							>See how it works<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left: 6px"><path d="M7 13l5 5 5-5M12 18V6" /></svg
+						></a>
+					</div>
+					<p class="hero-trust fade-in">Built by the team behind <a href="https://www.cognecto.com" target="_blank" rel="noopener noreferrer">Cognecto</a> — tracking 15,000+ km of Indian infrastructure</p>
+				</div>
+			</section>
+
+			<!-- ============ HOW IT WORKS ============ -->
+			<section class="section" id="how-it-works">
+				<div class="container">
+					<div class="section-label fade-in">How it works</div>
+					<h2 class="section-heading fade-in">Three steps. Ninety seconds.</h2>
+					<div class="steps-grid">
+						<div class="step-card fade-in">
+							<div class="step-number">01</div>
+							<h3 class="step-title">Share your context</h3>
+							<p class="step-body">7 simple fields. Name, company, stage, team, revenue, runway. Less than a minute.</p>
+						</div>
+						<div class="step-card fade-in">
+							<div class="step-number">02</div>
+							<h3 class="step-title">Describe your decision</h3>
+							<p class="step-body">Tell Sārathi what you're wrestling with. A pivot. A hire. A pricing change. Anything.</p>
+						</div>
+						<div class="step-card fade-in">
+							<div class="step-number">03</div>
+							<h3 class="step-title">Get your decision brief</h3>
+							<p class="step-body">Bias flags, clear recommendation, next 3 steps. Download it. Act on it.</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- ============ THE PROBLEM ============ -->
+			<section class="section section-dark" id="problem">
+				<div class="container">
+					<div class="section-label fade-in">The problem</div>
+					<h2 class="section-heading fade-in">Every founder makes 10+ high-stakes decisions per week.</h2>
+					<p class="section-subheading fade-in">Most make them alone.</p>
+
+					<div class="stat-callout fade-in">
+						<span class="stat-number">283</span>
+						<span class="stat-text">founders. Same pattern. Decisions driven by what they <em>want</em> to be true — not what <em>is</em> true.</span>
+					</div>
+
+					<div class="bias-grid">
+						<div class="bias-card fade-in">
+							<h3 class="bias-name">Sunk Cost Fallacy</h3>
+							<p class="bias-desc">You keep going because you've already invested — not because it's working.</p>
+						</div>
+						<div class="bias-card fade-in">
+							<h3 class="bias-name">Confirmation Bias</h3>
+							<p class="bias-desc">You seek data that supports what you've already decided.</p>
+						</div>
+						<div class="bias-card fade-in">
+							<h3 class="bias-name">Anchoring Effect</h3>
+							<p class="bias-desc">The first number you heard is still driving your estimate.</p>
+						</div>
+						<div class="bias-card fade-in">
+							<h3 class="bias-name">Planning Fallacy</h3>
+							<p class="bias-desc">It will take twice as long and cost twice as much. It always does.</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- ============ WHO IT'S FOR ============ -->
+			<section class="section" id="who">
+				<div class="container container-narrow">
+					<div class="section-label fade-in">Who it's for</div>
+					<ul class="audience-list" role="list">
+						<li class="audience-item fade-in">
+							<span class="audience-marker"></span>
+							Solo founders making decisions at 2am
+						</li>
+						<li class="audience-item fade-in">
+							<span class="audience-marker"></span>
+							Seed-stage teams with no advisory board
+						</li>
+						<li class="audience-item fade-in">
+							<span class="audience-marker"></span>
+							Anyone wrestling with a decision that keeps them up at night
+						</li>
+					</ul>
+					<p class="audience-coda fade-in">Starting with founders. <em>Built for everyone.</em></p>
+				</div>
+			</section>
+
+			<!-- ============ CREDIBILITY ============ -->
+			<section class="section section-dark" id="credibility">
+				<div class="container container-narrow">
+					<div class="section-label fade-in">About</div>
+					<h2 class="section-heading fade-in">Sārathi</h2>
+					<p class="cred-role fade-in">Decision Intelligence for Founders</p>
+					<blockquote class="cred-quote fade-in">
+						<p>"If we can bring intelligence to a 250-ton dumper, we can bring it to your next decision."</p>
+					</blockquote>
+					<div class="cred-why fade-in">
+						<h3 class="cred-why-title">Why Sārathi exists</h3>
+						<p class="cred-why-body">
+							"I spent two years selling Cognecto across boardrooms and government offices. Every founder I met was drowning in the same thing — not lack of information, but lack of clarity. Good people making bad decisions
+							because they were too close to the problem to see it clearly.
+						</p>
+						<p class="cred-why-body">Sārathi is the tool I wish I had."</p>
+						<p class="cred-why-attribution">— Anshul Saxena, Co-founder</p>
+					</div>
+				</div>
+			</section>
+
+			<!-- ============ FINAL CTA ============ -->
+			<section class="section section-cta" id="cta">
+				<div class="container container-narrow">
+					<h2 class="cta-heading fade-in">Your next decision<br /><span class="hero-accent">is waiting.</span></h2>
+					<form class="cta-form fade-in" id="early-access-form" action="https://formspree.io/f/mzdalyaw" method="POST">
+						<div class="email-group">
+							<input type="email" name="email" class="email-input" placeholder="you@mail.com" aria-label="Email for early access" required />
+							<button class="btn btn-primary" type="submit">Get Early Access</button>
+						</div>
+						<p class="cta-message" id="cta-message" aria-live="polite"></p>
+						<p class="cta-note">Free for founding members. No credit card.</p>
+					</form>
+					<div class="cta-divider fade-in"></div>
+					<a href="#" class="btn btn-primary btn-lg fade-in">Try Sārathi Free</a>
+					<div class="cred-connect fade-in">
+						<p class="cred-connect-text">Building something hard? If you have a decision you're stuck on — a hire, a pivot, a pricing call — I'll run it through Sārathi with you personally. 20 minutes. No pitch.</p>
+						<p class="cred-connect-cta">
+							<a href="https://cal.com/navitas28/sarathi" class="cred-connect-link" target="_blank" rel="noopener noreferrer">Book a session</a> or <a href="https://www.linkedin.com/in/anshulsaxena2807" target="_blank" rel="noopener noreferrer" class="cred-connect-link">DM on LinkedIn</a>
+						</p>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- Footer -->
+		<footer class="footer">
+			<div class="footer-inner">
+				<div class="footer-brand">
+					<svg class="footer-logo" width="24" height="24" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+						<circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="1.5" />
+						<circle cx="24" cy="24" r="3.5" stroke="currentColor" stroke-width="1.5" />
+						<line x1="24" y1="3" x2="24" y2="20.5" stroke="currentColor" stroke-width="1.2" />
+						<line x1="24" y1="27.5" x2="24" y2="45" stroke="currentColor" stroke-width="1.2" />
+						<line x1="3" y1="24" x2="20.5" y2="24" stroke="currentColor" stroke-width="1.2" />
+						<line x1="27.5" y1="24" x2="45" y2="24" stroke="currentColor" stroke-width="1.2" />
+						<line x1="9.15" y1="9.15" x2="21.5" y2="21.5" stroke="currentColor" stroke-width="1" />
+						<line x1="26.5" y1="26.5" x2="38.85" y2="38.85" stroke="currentColor" stroke-width="1" />
+						<line x1="38.85" y1="9.15" x2="26.5" y2="21.5" stroke="currentColor" stroke-width="1" />
+						<line x1="21.5" y1="26.5" x2="9.15" y2="38.85" stroke="currentColor" stroke-width="1" />
+						<circle cx="24" cy="3" r="2" fill="currentColor" />
+					</svg>
+					<p class="footer-meaning">Sārathi — Sanskrit for 'charioteer'. The one who guides.</p>
+				</div>
+				<div class="footer-meta">
+					<p class="footer-credit">From the team behind Cognecto</p>
+					<div class="footer-links">
+						<a href="https://www.linkedin.com/in/anshulsaxena2807" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+						<a href="https://x.com/Navitas2807" target="_blank" rel="noopener noreferrer" class="footer-link">X</a>
+						<a href="https://www.cognecto.com" target="_blank" rel="noopener noreferrer" class="footer-link">Cognecto</a>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<script src="./app.js" defer></script>
+	</body>
+</html>
